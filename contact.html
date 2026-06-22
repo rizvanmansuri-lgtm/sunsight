@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – SunSights Solar & Wind Energy Solutions</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- Google Fonts: Outfit (headings) + Poppins (body) per brand guidelines -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    /* ---- PAGE-HERO ---- */
+    .page-hero {
+      position: relative;
+      height: 380px;
+      background: url('https://www.getsunsights.com/wp-content/uploads/2019/08/contact-min.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 74px;
+    }
+    .page-hero-overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,0.38);
+    }
+    .page-hero-content { position: relative; z-index: 2; color: #fff; text-align: center; }
+    .page-hero-content .breadcrumb-item,
+    .page-hero-content .breadcrumb-item a { color: rgba(255,255,255,0.65); font-family:'Poppins',sans-serif; font-size:0.83rem; text-decoration:none; }
+    .page-hero-content .breadcrumb-item.active { color: var(--green-light); }
+    .page-hero-content .breadcrumb { justify-content: center; }
+    .page-hero-content h1 { font-size: clamp(2rem,4vw,3rem); font-weight:800; letter-spacing:-0.03em; margin-bottom:10px; color: #ffffff; }
+    .page-hero-content p { font-family:'Poppins',sans-serif; font-size:1.05rem; color:rgba(255,255,255,0.82); max-width:480px; margin: 0 auto; }
+
+    /* ---- INFO CARDS ---- */
+    .info-card {
+      background: var(--white);
+      border-radius: 14px;
+      border: 1px solid var(--grey-light);
+      padding: 28px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      transition: var(--transition);
+    }
+    .info-card:hover { box-shadow: var(--shadow-green); border-color: rgba(140,180,70,0.3); transform: translateY(-3px); }
+    .info-card .info-icon {
+      width: 50px; height: 50px; min-width: 50px;
+      background: var(--green-pale);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      color: var(--green-dark);
+    }
+    .info-card h6 { font-family:'Poppins',sans-serif; font-weight:700; color:var(--dark); font-size:0.88rem; margin-bottom:4px; text-transform:uppercase; letter-spacing:0.5px; }
+    .info-card p, .info-card a { font-family:'Poppins',sans-serif; color:var(--text-muted); font-size:0.93rem; margin:0; text-decoration:none; line-height:1.6; }
+    .info-card a:hover { color: var(--green-dark); }
+
+    /* ---- FORM CARD ---- */
+    .inquiry-form-card {
+      background: var(--white);
+      border-radius: 20px;
+      border: 1px solid var(--grey-light);
+      box-shadow: 0 8px 40px rgba(0,0,0,0.07);
+      padding: 48px;
+    }
+    @media(max-width:576px){ .inquiry-form-card{ padding: 28px 20px; } }
+    .inquiry-form-card h3 { font-size:1.5rem; font-weight:800; color:var(--dark); margin-bottom:6px; }
+    .inquiry-form-card .sub { font-family:'Poppins',sans-serif; color:var(--text-muted); font-size:0.93rem; margin-bottom:28px; }
+
+    .form-label { font-family:'Poppins',sans-serif; font-size:0.85rem; font-weight:600; color:var(--dark); margin-bottom:6px; }
+    .required-star { color: var(--green-dark); }
+
+    .form-control-sun, .form-select-sun {
+      border: 1.5px solid var(--grey-light);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.93rem;
+      color: var(--text);
+      transition: var(--transition);
+      width: 100%;
+      background: #fff;
+    }
+    .form-control-sun:focus, .form-select-sun:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(140,180,70,0.15);
+      outline: none;
+    }
+    .form-control-sun::placeholder { color: var(--text-muted); }
+
+    .category-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .cat-tab {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      border: 1.5px solid var(--grey-light);
+      background: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: var(--transition);
+      user-select: none;
+    }
+    .cat-tab:hover { border-color: var(--green); color: var(--green-dark); background: var(--green-pale); }
+    .cat-tab.active { border-color: var(--green); background: var(--green-pale); color: var(--green-dark); }
+
+    .product-checkboxes, .solution-checkboxes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .check-pill {
+      display: flex; align-items: center; gap: 6px;
+      padding: 7px 14px;
+      border-radius: 50px;
+      border: 1.5px solid var(--grey-light);
+      background: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: var(--transition);
+      user-select: none;
+    }
+    .check-pill input { display: none; }
+    .check-pill:hover { border-color: var(--green); color: var(--green-dark); }
+    .check-pill.checked { border-color: var(--green); background: var(--green-pale); color: var(--green-dark); font-weight:600; }
+    .check-pill.checked::before { content:'✓ '; }
+
+    .sub-options { display: none; padding: 16px; background: var(--grey-pale); border-radius: 12px; margin-top: 10px; }
+    .sub-options.show { display: block; }
+
+    /* ---- MAP SECTION ---- */
+    .map-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--grey-light);
+      box-shadow: var(--shadow-sm);
+      height: 340px;
+    }
+    .map-wrap iframe { width:100%; height:100%; border:none; }
+
+    /* ---- CTA ---- */
+    .cta-banner { background: var(--gradient); position:relative; overflow:hidden; }
+    .cta-banner::before { content:'☀️'; position:absolute; font-size:20rem; opacity:0.07; top:-60px; right:-60px; pointer-events:none; }
+    .cta-title { color:var(--dark); font-size:clamp(1.6rem,3vw,2.8rem); font-weight:800; }
+    .cta-sub { color:rgba(26,36,9,0.72); font-family:'Poppins',sans-serif; font-size:1.05rem; }
+    .cta-banner .btn-white { background:#fff; color:var(--green-dark); border:none; border-radius:50px; font-family:'Poppins',sans-serif; font-weight:600; box-shadow:0 6px 24px rgba(0,0,0,0.1); transition:var(--transition); }
+    .cta-banner .btn-white:hover { background:var(--dark); color:#fff; }
+  </style>
+</head>
+<body class="has-top-bar">
+
+<!-- ===== TOP INFO BAR (Option 1) ===== -->
+<div class="top-info-bar">
+  <a href="tel:+917229044369"><i class="bi bi-telephone-fill"></i> 72290 44369 / 9316731288</a>
+  <span class="tib-divider">|</span>
+  <a href="mailto:info@sunsightsenergy.com"><i class="bi bi-envelope-fill"></i> info@sunsightsenergy.com</a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<div class="nav-pill-wrapper" id="navPillWrapper">
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="nav-inner">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/sunsights-logo-new.png" alt="SunSights" class="nav-logo"/>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="mobile-burger"><span></span><span></span><span></span></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav nav-center align-items-lg-center">
+        <li class="nav-item mega-nav-item">
+          <a class="nav-link" href="#" data-mega="mega-tech" aria-expanded="false">Products <i class="bi bi-chevron-down nav-chevron"></i></a>
+        </li>
+        <li class="nav-item mega-nav-item">
+          <a class="nav-link" href="#" data-mega="mega-digital" aria-expanded="false">Cloud Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+        </li>
+        <li class="nav-item mega-nav-item">
+          <a class="nav-link" href="#" data-mega="mega-green" aria-expanded="false">Renewable Energy Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active-section" href="contact.html">Contact Us</a></li>
+        <li class="nav-item d-lg-none mt-3 px-2">
+          <a href="contact.html" class="btn btn-primary-sun w-100 py-2">Get Brochures</a>
+        </li>
+      </ul>
+      <div class="nav-cta d-none d-lg-flex align-items-center">
+        <a href="contact.html" class="btn btn-primary-sun px-4 py-2" style="font-size:0.85rem;">Get Brochures</a>
+      </div>
+    </div>
+  </div>
+</nav>
+</div>
+
+<!-- ========== MEGA OVERLAY ========== -->
+<div class="mega-overlay" id="megaOverlay"></div>
+
+<!-- ========== MEGA MENU: STICK LOGGER ========== -->
+<div class="mega-menu" id="mega-tech">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Products</span>
+        <a href="product-inverter-stick-logger.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-hdd-network-fill"></i></span><span>Universal Inverter Stick Logger</span></a>
+        <div class="mega-sub-group">
+          <a href="product-inverter-stick-logger-gsm.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-reception-4"></i></span><span>GSM</span></a>
+          <a href="product-inverter-stick-logger-wifi.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-wifi"></i></span><span>WiFi</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: DIGITAL SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-digital">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Cloud Solutions</span>
+        <a href="digital-sunsights-live.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-sun-fill"></i></span><span>SunSights Live</span></a>
+        <a href="digital-sunconnect.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-diagram-3"></i></span><span>SunSights Connect</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: CLEAN ENERGY SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-green">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Renewable Energy Solutions</span>
+        <a href="energy-rooftop-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-house-heart"></i></span><span>Rooftop Solar Solutions</span></a>
+        <a href="energy-hybrid-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-lightning-charge"></i></span><span>Hybrid Solar Systems</span></a>
+        <a href="energy-bess.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-battery-charging"></i></span><span>BESS</span></a>
+        <a href="energy-ev-parking.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ev-station-fill"></i></span><span>Solarize EV Solution</span></a>
+        <a href="energy-offgrid.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-globe"></i></span><span>Off-grid Energy Solutions</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== PAGE HERO ========== -->
+<section class="page-hero">
+  <div class="page-hero-overlay"></div>
+  <div class="container text-center">
+    <div class="page-hero-content">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb mb-0 justify-content-center">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">Contact Us</li>
+        </ol>
+      </nav>
+      <h1>Contact Us</h1>
+      <p>We listen, we think, we implement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== QUICK INFO CARDS ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Get Brochures</p>
+      <h2 class="section-title">We're Here to Help</h2>
+      <p class="section-sub">Reach out through any of the channels below — our team typically responds within one business day.</p>
+    </div>
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+          <div>
+            <h6>India Office</h6>
+            <p>SunSights Energy Private Limited, 32, D/4, Phase 1, G.I.D.C Estate, V.U. Nagar – 388 121, Gujarat, India.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-telephone-fill"></i></div>
+          <div>
+            <h6>Phone</h6>
+            <p>72290 44369 / 9316731288</p>
+            <p class="mt-1" style="font-size:0.82rem;color:var(--grey);">Mon – Sat: 9:30 AM – 6:30 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
+          <div>
+            <h6>Email</h6>
+            <a href="mailto:info@getsunsights.com">info@getsunsights.com</a><br/>
+            <a href="mailto:sales@getsunsight.com">sales@getsunsight.com</a>
+            <p class="mt-1" style="font-size:0.82rem;color:var(--grey);">We reply within 24 hours</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== INQUIRY FORM + MAP ========== -->
+    <div class="row g-5 align-items-start">
+
+      <!-- FORM -->
+      <div class="col-lg-7">
+        <div class="inquiry-form-card">
+          <h3>Register / Inquire Now</h3>
+          <p class="sub">Fill out the form and our team will get back to you shortly.</p>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label">First Name <span class="required-star">*</span></label>
+              <input type="text" class="form-control-sun" placeholder="First name"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Last Name <span class="required-star">*</span></label>
+              <input type="text" class="form-control-sun" placeholder="Last name"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Phone <span class="required-star">*</span></label>
+              <input type="tel" class="form-control-sun" placeholder="+91 XXXXX XXXXX"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Email Address <span class="required-star">*</span></label>
+              <input type="email" class="form-control-sun" placeholder="your@email.com"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Company / Address</label>
+              <input type="text" class="form-control-sun" placeholder="Your company or address"/>
+            </div>
+
+            <!-- Category -->
+            <div class="col-12">
+              <label class="form-label">Category</label>
+              <div class="category-tabs">
+                <div class="cat-tab active" data-target="products-sub" onclick="switchCat(this)">
+                  <i class="bi bi-box-seam"></i> Products
+                </div>
+                <div class="cat-tab" data-target="solutions-sub" onclick="switchCat(this)">
+                  <i class="bi bi-cloud"></i> Cloud Solutions
+                </div>
+              </div>
+
+              <!-- Products sub-options -->
+              <div class="sub-options show" id="products-sub">
+                <p class="mb-2" style="font-family:'Poppins',sans-serif;font-size:0.8rem;font-weight:600;color:var(--grey);text-transform:uppercase;letter-spacing:0.5px;">Select Products</p>
+                <div class="product-checkboxes">
+                  <label class="check-pill" onclick="togglePill(this)"><input type="checkbox"> Universal Inverter Stick Logger</label>
+                  <label class="check-pill" onclick="togglePill(this)"><input type="checkbox"> WiFi</label>
+                  <label class="check-pill" onclick="togglePill(this)"><input type="checkbox"> GSM</label>
+                </div>
+              </div>
+
+
+              <!-- Solutions sub-options -->
+              <div class="sub-options" id="solutions-sub">
+                <p class="mb-2" style="font-family:'Poppins',sans-serif;font-size:0.8rem;font-weight:600;color:var(--grey);text-transform:uppercase;letter-spacing:0.5px;">Select Solutions</p>
+                <div class="solution-checkboxes">
+                  <label class="check-pill" onclick="togglePill(this)"><input type="checkbox"> SunSights Live</label>
+                  <label class="check-pill" onclick="togglePill(this)"><input type="checkbox"> SunSights Connect</label>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-12">
+              <label class="form-label">Your Message</label>
+              <textarea class="form-control-sun" rows="4" placeholder="Tell us how we can help you..."></textarea>
+            </div>
+
+            <div class="col-12 mt-2">
+              <button class="btn btn-primary-sun w-100 py-3" style="font-size:1rem;" onclick="handleSubmit(this)">
+                Send Inquiry <i class="bi bi-send-fill ms-2"></i>
+              </button>
+              <p class="text-center mt-3 mb-0" style="font-family:'Poppins',sans-serif;font-size:0.8rem;color:var(--text-muted);">
+                <i class="bi bi-shield-check me-1" style="color:var(--green);"></i>
+                Your information is secure and will never be shared.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAP + SOCIAL -->
+      <div class="col-lg-5">
+        <div class="mb-4">
+          <h5 style="font-weight:700;margin-bottom:16px;">Find Us</h5>
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3688.0!2d72.9!3d22.53!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDMxJzQ4LjAiTiA3MsKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="SunSights Office Location">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Office details repeat -->
+        <div style="background:var(--grey-pale);border-radius:14px;padding:24px;border:1px solid var(--grey-light);">
+          <h6 style="font-family:'Poppins',sans-serif;font-weight:700;color:var(--dark);margin-bottom:16px;font-size:0.88rem;text-transform:uppercase;letter-spacing:0.5px;">India Office</h6>
+          <div class="d-flex gap-3 mb-3">
+            <i class="bi bi-geo-alt-fill" style="color:var(--green);margin-top:3px;"></i>
+            <p style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--text-muted);margin:0;line-height:1.6;">SunSights Energy Private Limited, 32, D/4, Phase 1, G.I.D.C Estate, V.U. Nagar – 388 121, Gujarat, India.</p>
+          </div>
+          <div class="d-flex gap-3 mb-3">
+            <i class="bi bi-telephone-fill" style="color:var(--green);margin-top:3px;"></i>
+            <p style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--text-muted);margin:0;">72290 44369 / 9316731288</p>
+          </div>
+          <div class="d-flex gap-3 mb-4">
+            <i class="bi bi-envelope-fill" style="color:var(--green);margin-top:3px;"></i>
+            <div>
+              <a href="mailto:info@getsunsights.com" style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--green-dark);text-decoration:none;display:block;">info@getsunsights.com</a>
+              <a href="mailto:sales@getsunsight.com" style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--green-dark);text-decoration:none;display:block;margin-top:4px;">sales@getsunsight.com</a>
+            </div>
+          </div>
+          <hr style="border-color:var(--grey-light);margin-bottom:16px;"/>
+          <p style="font-family:'Poppins',sans-serif;font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--grey);margin-bottom:12px;">Follow Us</p>
+          <div class="d-flex gap-2">
+            <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer pt-3 pb-2">
+  <div class="footer-inner">
+    <div class="row g-3 pb-2">
+      <div class="col-lg-3 col-md-6">
+        <div class="mb-2">
+          <img src="images/sunsights-logo-new.png" alt="SunSights" class="footer-logo"/>
+        </div>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Solar and Wind Energy product manufacturer and solution provider committed to a sustainable tomorrow.</p>
+      </div>
+      <div class="col-lg-3 col-md-6" style="padding-left: 2.5rem;">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="http://www.getsunsights.com/news/" target="_blank">News</a></li>
+          <li><a href="http://www.getsunsights.com/faqs/" target="_blank">FAQs</a></li>
+          <li><a href="http://www.getsunsights.com/calculator/" target="_blank">Calculator</a></li>
+          <li><a href="http://www.getsunsights.com/downloads/" target="_blank">Downloads</a></li>
+          <li><a href="http://www.getsunsights.com/privacy-policy/" target="_blank">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+                <h6 class="footer-heading">Products</h6>
+        <ul class="footer-links">
+          <li><a href="product-inverter-stick-logger.html">Universal Inverter Stick Logger</a></li>
+          <li><a href="product-inverter-stick-logger-wifi.html">WiFi</a></li>
+          <li><a href="product-inverter-stick-logger-gsm.html">GSM</a></li>
+        </ul>
+        <h6 class="footer-heading mt-3">Solutions</h6>
+        <ul class="footer-links">
+          <li><a href="digital-sunsights-live.html">SunSights Live</a></li>
+          <li><a href="digital-sunconnect.html">SunSights Connect</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Stay updated with solar news and offers.</p>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control form-control-sun" placeholder="Your email"/>
+          <button class="btn btn-primary-sun px-3"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="d-flex gap-2 mt-2">
+          <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <div class="pt-2">
+      <p class="small mb-0" style="color:rgba(255,255,255,0.65);font-family:'Poppins',sans-serif;">© 2026 SunSights Energy Private Limited All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+  function switchCat(el) {
+    document.querySelectorAll('.cat-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.sub-options').forEach(s => s.classList.remove('show'));
+    el.classList.add('active');
+    const target = el.dataset.target;
+    if (target) document.getElementById(target).classList.add('show');
+  }
+
+  function togglePill(el) {
+    el.classList.toggle('checked');
+  }
+
+  function handleSubmit(btn) {
+    btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.innerHTML = '<i class="bi bi-check-circle me-2"></i> Message Sent!';
+      btn.style.background = 'var(--green-dark)';
+    }, 1800);
+  }
+</script>
+</body>
+</html>

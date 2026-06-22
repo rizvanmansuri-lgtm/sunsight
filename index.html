@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SunSights – Solar & Wind Energy Solutions</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- Google Fonts: Outfit (headings) + Poppins (body) per brand guidelines -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="has-top-bar">
+
+<!-- ===== TOP INFO BAR (Option 1) ===== -->
+<div class="top-info-bar">
+  <a href="tel:+917229044369"><i class="bi bi-telephone-fill"></i> 72290 44369 / 9316731288</a>
+  <span class="tib-divider">|</span>
+  <a href="mailto:info@sunsightsenergy.com"><i class="bi bi-envelope-fill"></i> info@sunsightsenergy.com</a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<div class="nav-pill-wrapper" id="navPillWrapper">
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+    <div class="nav-inner">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/sunsights-logo-new.png" alt="SunSights" class="nav-logo"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="mobile-burger"><span></span><span></span><span></span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav nav-center align-items-lg-center">
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="product-inverter-stick-logger.html" data-mega="mega-tech" aria-expanded="false">Products <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-digital" aria-expanded="false">Cloud Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-green" aria-expanded="false">Renewable Energy Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item d-lg-none mt-3 px-2">
+            <a href="contact.html" class="btn btn-primary-sun w-100 py-2">Get Brochures</a>
+          </li>
+        </ul>
+        <div class="nav-cta d-none d-lg-flex align-items-center">
+          <a href="contact.html" class="btn btn-primary-sun px-4 py-2" style="font-size:0.85rem;">Get Brochures</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- ========== MEGA OVERLAY ========== -->
+<div class="mega-overlay" id="megaOverlay"></div>
+
+<!-- ========== MEGA MENU: STICK LOGGER ========== -->
+<div class="mega-menu" id="mega-tech">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Products</span>
+        <a href="product-inverter-stick-logger.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-hdd-network-fill"></i></span><span>Universal Inverter Stick Logger</span></a>
+        <div class="mega-sub-group">
+          <a href="product-inverter-stick-logger-gsm.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-reception-4"></i></span><span>GSM</span></a>
+          <a href="product-inverter-stick-logger-wifi.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-wifi"></i></span><span>WiFi</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: DIGITAL SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-digital">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Cloud Solutions</span>
+        <a href="digital-sunsights-live.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-sun-fill"></i></span><span>SunSights Live</span></a>
+        <a href="digital-sunconnect.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-diagram-3"></i></span><span>SunSights Connect</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: CLEAN ENERGY SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-green">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Renewable Energy Solutions</span>
+        <a href="energy-rooftop-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-house-heart"></i></span><span>Rooftop Solar Solutions</span></a>
+        <a href="energy-hybrid-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-lightning-charge"></i></span><span>Hybrid Solar Systems</span></a>
+        <a href="energy-bess.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-battery-charging"></i></span><span>BESS</span></a>
+        <a href="energy-ev-parking.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ev-station-fill"></i></span><span>Solarize EV Solution</span></a>
+        <a href="energy-offgrid.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-globe"></i></span><span>Off-grid Energy Solutions</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== HERO CAROUSEL ========== -->
+<section id="home">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="7000" data-bs-wrap="true">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+    </div>
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active hero-slide slide-1" style="background-image: url('images/hero-slide1.png'); background-size: cover; background-position: center center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center justify-content-start text-start">
+            <div class="col-lg-9" data-aos="fade-up">
+              <span class="hero-badge">🌱 Clean Energy for Tomorrow</span>
+              <h1 class="hero-title">Keep the <span style="color:#8CB446;">Planet Green</span> for Future Generations</h1>
+              <p class="hero-sub">Switch to <span style="color:#ffffff;">solar energy</span> with SunSights — smarter, cleaner, and more affordable power for your home and business.</p>
+              <div class="d-flex gap-3 flex-wrap justify-content-start">
+                <a href="#contact" class="btn btn-primary-sun btn-lg px-5">Inquire Now</a>
+                <a href="#products" class="btn btn-outline-sun btn-lg px-5">Explore Products</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item hero-slide slide-2" style="background-image: url('images/hero-slide2.png'); background-size: cover; background-position: center center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center justify-content-start text-start">
+            <div class="col-lg-9">
+              <span class="hero-badge">☀️ World's Most Plentiful Energy</span>
+              <h1 class="hero-title"><span style="color:#8CB446;">Solar Energy</span> — Most Accessible Power Source on <span style="color:#8CB446;">Earth</span></h1>
+              <p class="hero-sub">Affordable, renewable, and everywhere. It's time to harness the power of the sun.</p>
+              <a href="#contact" class="btn btn-primary-sun btn-lg px-5">Inquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item hero-slide slide-3" style="background-image: url('images/hero-slide3.png'); background-size: cover; background-position: center center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center justify-content-start text-start">
+            <div class="col-lg-9">
+              <span class="hero-badge">⚡ Sustainable Energy Policy</span>
+              <h1 class="hero-title">Putting Consumers & <span style="color:#8CB446;">Environment</span> First</h1>
+              <p class="hero-sub">A sustainable energy policy that prioritizes human health, the environment, and peace — starting with you.</p>
+              <a href="#contact" class="btn btn-primary-sun btn-lg px-5">Inquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-item hero-slide slide-4" style="background-image: url('images/hero-slide4.png'); background-size: cover; background-position: center center;">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+          <div class="row h-100 align-items-center justify-content-start text-start">
+            <div class="col-lg-9">
+              <span class="hero-badge">🏡 Start at Home</span>
+              <h1 class="hero-title">Saving <span style="color:#8CB446;">Earth</span> Starts from Home</h1>
+              <p class="hero-sub">We make going solar simple — with fast installation, quality products, and unmatched support.</p>
+              <a href="#contact" class="btn btn-primary-sun btn-lg px-5">Inquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ========== WHY SUNSIGHTS ========== -->
+<section class="why-section py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Why Choose Us</p>
+      <h2 class="section-title">The SunSights Advantage</h2>
+      <p class="section-sub">Trusted by hundreds of households and businesses across India for reliable, sustainable energy.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-award-fill"></i></div>
+          <h6>Quality Products</h6>
+          <p class="feature-desc">Premium solar panels and IoT devices with rigorous quality checks and international certifications.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-graph-up-arrow"></i></div>
+          <h6>Highest ROI</h6>
+          <p class="feature-desc">Maximise your savings with systems engineered for peak performance and long-term return on investment.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-headphones"></i></div>
+          <h6>Best After Sales</h6>
+          <p class="feature-desc">Dedicated support team with fast response times and comprehensive maintenance plans post-installation.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-shield-fill-check"></i></div>
+          <h6>Credibility</h6>
+          <p class="feature-desc">Trusted by 500+ households and businesses across India with a proven track record of delivery.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="1.8rem" height="1.8rem">
+              <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2-8 2s-2-3-6-3c0 0 3 2 3 8-2 0-5-1-7-5 0 0 0 5 5 7-1 2-2 4-3 5h2l3-5.5c1 .5 2 1.5 1.5 3.5h2C19.5 20 20 15 17 8z"/>
+            </svg>
+          </div>
+          <h6>Sustainability</h6>
+          <p class="feature-desc">Every installation contributes to a greener planet — tracked through our carbon savings dashboard.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-4">
+        <div class="feature-card text-center p-4">
+          <div class="feature-icon mb-3"><i class="bi bi-wrench-adjustable-circle-fill"></i></div>
+          <h6>Fast Installation</h6>
+          <p class="feature-desc">Swift setup by certified engineers — most residential systems go live within a single day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUCTS ========== -->
+<section id="products" class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Innovative Technology</p>
+      <h2 class="section-title">Our Products</h2>
+      <p class="section-sub">Innovative IoT-equipped, portable, and safe products engineered to deliver uninterrupted renewable energy.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2022/05/Universal-inverter-stick-logger-image3.png"
+                 alt="Universal Inverter Stick Logger" class="img-fluid"/>
+            <div class="product-overlay">
+              <a href="product-inverter-stick-logger.html" class="btn btn-primary-sun">Learn More</a>
+            </div>
+          </div>
+          <div class="product-body p-4">
+            <span class="product-tag">IoT Device</span>
+            <h4 class="mt-2">Universal Inverter Stick Logger</h4>
+            <p>Monitor panel working, PV generation, and overall system performance from anywhere in the world via a simple plug-and-play device.</p>
+            <a href="product-inverter-stick-logger.html" class="btn-text-link">View Details <i class="bi bi-arrow-right-circle-fill"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-5">
+        <div class="product-card h-100">
+          <div class="product-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/sunsights-live-side-image-min.jpg"
+                 alt="SunSights Live" class="img-fluid"/>
+            <div class="product-overlay">
+              <a href="digital-sunsights-live.html" class="btn btn-primary-sun">Learn More</a>
+            </div>
+          </div>
+          <div class="product-body p-4">
+            <span class="product-tag">Software Platform</span>
+            <h4 class="mt-2">SunSights Live</h4>
+            <p>A web, mobile, and dashboard application for remote solar generation tracking and real-time analysis — accessible anytime, anywhere.</p>
+            <a href="digital-sunsights-live.html" class="btn-text-link">View Details <i class="bi bi-arrow-right-circle-fill"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats-section py-5">
+  <div class="container py-4">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="2.2rem" height="2.2rem">
+              <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2-8 2s-2-3-6-3c0 0 3 2 3 8-2 0-5-1-7-5 0 0 0 5 5 7-1 2-2 4-3 5h2l3-5.5c1 .5 2 1.5 1.5 3.5h2C19.5 20 20 15 17 8z"/>
+            </svg>
+          </div>
+          <div class="stat-number counter" data-target="5000">0+</div>
+          <div class="stat-label">Trees Planted</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="2.2rem" height="2.2rem">
+              <path d="M17 16l-4-4V8.82C14.16 8.4 15 7.3 15 6c0-1.66-1.34-3-3-3S9 4.34 9 6c0 1.3.84 2.4 2 2.82V12l-4 4H3v2h18v-2h-4zm-5-10c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1z"/>
+              <path d="M7 17l2.41-2.41L12 17.17l2.59-2.58L17 17H7z"/>
+            </svg>
+          </div>
+          <div class="stat-number counter" data-target="1200">0+</div>
+          <div class="stat-label">Inverters Shipped</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="2.2rem" height="2.2rem">
+              <path d="M7 2v11h3v9l7-12h-4l4-8z"/>
+            </svg>
+          </div>
+          <div class="stat-number counter" data-target="10">0+</div>
+          <div class="stat-label">MW Generated</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="2.2rem" height="2.2rem">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </div>
+          <div class="stat-number counter" data-target="300">0+</div>
+          <div class="stat-label">Active Sites</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SOLUTIONS ========== -->
+<section id="solutions" class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Tailored for You</p>
+      <h2 class="section-title">Our Solutions</h2>
+      <p class="section-sub">Customised solar solutions designed around your space, power needs, and budget — for homes and businesses alike.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6">
+        <div class="solution-card solution-residential">
+          <div class="solution-overlay"></div>
+          <div class="solution-content">
+            <i class="bi bi-house-heart-fill fs-1 mb-3"></i>
+            <h3>Residential</h3>
+            <p>Based on rooftop area, power utility, or budget — we implement the perfect residential solar system for your home.</p>
+            <a href="solution-residential.html" class="btn btn-outline-light mt-3">Explore Residential</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="solution-card solution-commercial">
+          <div class="solution-overlay"></div>
+          <div class="solution-content">
+            <i class="bi bi-buildings-fill fs-1 mb-3"></i>
+            <h3>Commercial</h3>
+            <p>Scalable commercial solar solutions that maximise energy savings and ROI for businesses of any size.</p>
+            <a href="solution-commercial.html" class="btn btn-outline-light mt-3">Explore Commercial</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects" class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Real-World Impact</p>
+      <h2 class="section-title">Our Projects</h2>
+      <p class="section-sub">SunSights has been actively involved in major commercial projects and residential solar installations across India, including an 800kW+ government tender in Gujarat.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2020/11/BD_Enterprise_installation.jpg" alt="B.D Enterprises" class="img-fluid"/>
+            <div class="project-badge">100 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">100kW, Silvasa — B.D Enterprises</h6>
+            <p class="small text-muted mb-0">Solar grid-tied rooftop system at company building.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2020/11/Yogesh_pujara_site.jpg" alt="Gandhinagar Residential" class="img-fluid"/>
+            <div class="project-badge">19.24 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">19.24kW, Gandhinagar — Residential Rooftop</h6>
+            <p class="small text-muted mb-0">Solar grid-tied rooftop system at residential home.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2020/11/Deepshah01.jpg" alt="Ahmedabad Residential" class="img-fluid"/>
+            <div class="project-badge">13.32 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">13.32kW, Ahmedabad — Residential Rooftop</h6>
+            <p class="small text-muted mb-0">Solar grid-tied rooftop system at residential home.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2020/11/BST_Project.jpeg" alt="BST Eltromat" class="img-fluid"/>
+            <div class="project-badge">50 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">50kW, Anand — BST Eltromat India Pvt. Ltd.</h6>
+            <p class="small text-muted mb-0">Solar grid-tied rooftop system at company building.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2019/06/Ambala.jpeg" alt="Advanced Microdevices" class="img-fluid"/>
+            <div class="project-badge">100 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">100kW, Ambala — Advanced Microdevices</h6>
+            <p class="small text-muted mb-0">Hybrid solar solution delivering sustainable and reliable power.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="https://www.getsunsights.com/wp-content/uploads/2019/09/IMG_6324.jpg" alt="SLS HQ" class="img-fluid"/>
+            <div class="project-badge">60 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">60kW, Anand — System Level Solutions (HQ)</h6>
+            <p class="small text-muted mb-0">Solar grid-tied rooftop system at company HQ building.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="http://www.getsunsights.com/case-studies/" class="btn btn-outline-sun btn-lg px-5">View All Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== VIDEO SECTION ========== -->
+<section class="video-section py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Learn &amp; Understand</p>
+      <h2 class="section-title">Solar Installation Videos</h2>
+      <p class="section-sub">Explore solar concepts through our curated video series — from micro inverters to energy measurement.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-sm-6 col-lg-3">
+        <a href="https://www.youtube.com/watch?v=nRKRsmSGPPY" target="_blank" class="video-thumb-card">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/video-thumb-2.png" alt="Ministry Video" class="img-fluid"/>
+          <div class="video-play"><i class="bi bi-play-circle-fill"></i></div>
+          <div class="video-label">Ministry of New &amp; Renewable Energy</div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="https://www.youtube.com/watch?v=NLO9w963Aj0" target="_blank" class="video-thumb-card">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/video-thumb-3.png" alt="Hybrid Solution" class="img-fluid"/>
+          <div class="video-play"><i class="bi bi-play-circle-fill"></i></div>
+          <div class="video-label">Hybrid Solution</div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="https://www.youtube.com/watch?v=Caf1JIz4X2I" target="_blank" class="video-thumb-card">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/video-thumb-4.png" alt="Energy Measured" class="img-fluid"/>
+          <div class="video-play"><i class="bi bi-play-circle-fill"></i></div>
+          <div class="video-label">How Is Energy Measured?</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BLOG ========== -->
+<section id="blog" class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Articles &amp; Insights</p>
+      <h2 class="section-title">Articles &amp; Blogs</h2>
+      <p class="section-sub">Sharing ideas, views, and knowledge about the future of renewable energy.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="blog-card h-100">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/wind-solar-side-image-2-min.jpg" alt="Smart Grid" class="blog-img"/>
+          <div class="blog-body p-4">
+            <span class="blog-cat">Grid Technology</span>
+            <h5 class="mt-2">Smart-Grid: A Panacea for Energy Poverty</h5>
+            <p class="text-muted small">Exploring how smart grid infrastructure can address energy access challenges across developing regions.</p>
+            <a href="https://www.getsunsights.com/smart-grid-a-panacea-for-energy-poverty/" class="btn-text-link">Read More <i class="bi bi-arrow-right-circle-fill"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="blog-card h-100">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/our-mission-1.jpg" alt="India Solar" class="blog-img"/>
+          <div class="blog-body p-4">
+            <span class="blog-cat">Solar Policy</span>
+            <h5 class="mt-2">Can India Lead the World in Harnessing Solar Energy?</h5>
+            <p class="text-muted small">India's rooftop solar potential and the policy pathways to make it a global leader in renewable energy.</p>
+            <a href="https://www.getsunsights.com/roof-top/" class="btn-text-link">Read More <i class="bi bi-arrow-right-circle-fill"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="blog-card h-100">
+          <img src="https://www.getsunsights.com/wp-content/uploads/2019/08/wind-solar-banner-image-min.jpg" alt="Demand Response" class="blog-img"/>
+          <div class="blog-body p-4">
+            <span class="blog-cat">Energy Storage</span>
+            <h5 class="mt-2">Why Demand Response (DR) is Known as Virtual Storage?</h5>
+            <p class="text-muted small">A deep dive into demand response mechanisms and how they reshape energy grids.</p>
+            <a href="https://www.getsunsights.com/demand-and-response/" class="btn-text-link">Read More <i class="bi bi-arrow-right-circle-fill"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="http://www.getsunsights.com/news/" class="btn btn-outline-sun btn-lg px-5">View All Articles</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Get Brochures</p>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-sub">Have a question or ready to go solar? We'd love to hear from you.</p>
+    </div>
+    <div class="row g-5 justify-content-center">
+      <div class="col-lg-5 d-flex flex-column">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card-new p-4 p-md-5 flex-grow-1">
+          <h5 class="mb-4" style="font-weight:800;color:#fff;letter-spacing:-0.02em;">Contact Information</h5>
+          <hr style="border-color:rgba(255,255,255,0.18);margin-bottom:1.5rem;"/>
+
+          <!-- Address Row -->
+          <div class="d-flex gap-3 mb-4 align-items-flex-start">
+            <div class="contact-icon-white"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <p class="contact-info-label mb-1">ADDRESS</p>
+              <p class="mb-0 contact-info-value">SunSights Energy Private Limited, 32, D/4, Phase 1, G.I.D.C Estate, V.U. Nagar – 388 121, Gujarat.</p>
+            </div>
+          </div>
+          <hr style="border-color:rgba(255,255,255,0.12);margin-bottom:1.5rem;"/>
+
+          <!-- Phone Row -->
+          <div class="d-flex gap-3 mb-4 align-items-flex-start">
+            <div class="contact-icon-white"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <p class="contact-info-label mb-1">PHONE</p>
+              <p class="mb-0 contact-info-value">72290 44369 / 9316731288</p>
+            </div>
+          </div>
+          <hr style="border-color:rgba(255,255,255,0.12);margin-bottom:1.5rem;"/>
+
+          <!-- Email Row -->
+          <div class="d-flex gap-3 mb-4 align-items-flex-start">
+            <div class="contact-icon-white"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <p class="contact-info-label mb-1">EMAIL</p>
+              <p class="mb-0"><a href="mailto:info@getsunsights.com" class="contact-info-value" style="text-decoration:none;">info@getsunsights.com</a></p>
+              <p class="mb-0 mt-1"><a href="mailto:sales@getsunsight.com" class="contact-info-value" style="text-decoration:none;">sales@getsunsight.com</a></p>
+            </div>
+          </div>
+          <hr style="border-color:rgba(255,255,255,0.12);margin-bottom:1.5rem;"/>
+
+          <!-- Hours Row -->
+          <div class="d-flex gap-3 align-items-flex-start">
+            <div class="contact-icon-white"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <p class="contact-info-label mb-1">HOURS</p>
+              <p class="mb-0 contact-info-value">Mon – Sat: 9:30 AM – 6:30 PM</p>
+            </div>
+          </div>
+        </div>
+        <!-- Buttons OUTSIDE the card -->
+        <div class="d-flex gap-3 mt-3">
+          <a href="tel:+917229044369" class="btn btn-primary-sun flex-fill py-3 contact-action-btn">
+            <i class="bi bi-telephone-fill"></i><span>Call Now</span>
+          </a>
+          <a href="mailto:info@getsunsights.com" class="btn btn-outline-sun flex-fill py-3 contact-action-btn contact-email-btn">
+            <i class="bi bi-envelope-fill"></i><span>Send Email</span>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="contact-form-card p-4 p-md-5">
+          <h5 class="mb-4 text-center">Send an Inquiry</h5>
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control form-control-sun" placeholder="Your name"/>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control form-control-sun" placeholder="your@email.com"/>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control form-control-sun" placeholder="+91 XXXXX XXXXX"/>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control form-control-sun" rows="4" placeholder="How can we help you?"></textarea>
+          </div>
+          <button class="btn btn-primary-sun w-100 py-3" style="justify-content:center;">Send Message <i class="bi bi-send-fill"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer pt-3 pb-2">
+  <div class="footer-inner">
+    <div class="row g-3 pb-2">
+      <div class="col-lg-3 col-md-6">
+        <div class="mb-2">
+          <img src="images/sunsights-logo-new.png" alt="SunSights" class="footer-logo"/>
+        </div>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Solar and Wind Energy product manufacturer and solution provider committed to a sustainable tomorrow.</p>
+      </div>
+      <div class="col-lg-3 col-md-6" style="padding-left: 2.5rem;">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Calculator</a></li>
+          <li><a href="#">Downloads</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+                <h6 class="footer-heading">Products</h6>
+        <ul class="footer-links">
+          <li><a href="product-inverter-stick-logger.html">Universal Inverter Stick Logger</a></li>
+          <li><a href="product-inverter-stick-logger-wifi.html">WiFi</a></li>
+          <li><a href="product-inverter-stick-logger-gsm.html">GSM</a></li>
+        </ul>
+        <h6 class="footer-heading mt-3">Solutions</h6>
+        <ul class="footer-links">
+          <li><a href="digital-sunsights-live.html">SunSights Live</a></li>
+          <li><a href="digital-sunconnect.html">SunSights Connect</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Stay updated with solar news and offers.</p>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control form-control-sun" placeholder="Your email"/>
+          <button class="btn btn-primary-sun px-3"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="d-flex gap-2 mt-2">
+          <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <div class="pt-2">
+      <p class="small mb-0" style="color:rgba(255,255,255,0.65);font-family:'Poppins',sans-serif;">© 2026 SunSights Energy Private Limited All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

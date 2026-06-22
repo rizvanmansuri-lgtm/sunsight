@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Residential Solar Solutions – SunSights Energy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+  .page-hero {
+    position: relative; height: 480px;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 96px;
+    background-size: cover; background-position: center top;
+  }
+  .page-hero-overlay { position:absolute; inset:0; background:linear-gradient(135deg,rgba(0,0,0,0.65) 0%,rgba(26,36,9,0.45) 100%); }
+  .page-hero-content { position:relative; z-index:2; color:#fff; text-align:center; }
+  .page-hero-content h1 { font-family:'Outfit',sans-serif; font-size:clamp(2.4rem,5vw,3.8rem); font-weight:800; letter-spacing:-0.03em; text-shadow:0 2px 10px rgba(0,0,0,0.30); color:#fff !important; margin-bottom:14px; }
+  .page-hero-content p { font-family:'Poppins',sans-serif; font-size:1.1rem; color:rgba(255,255,255,0.92); max-width:600px; margin:0 auto; line-height:1.7; }
+  .breadcrumb-item, .breadcrumb-item a { color:rgba(255,255,255,0.75); font-family:'Poppins',sans-serif; font-size:0.88rem; text-decoration:none; }
+  .breadcrumb-item.active { color:#c8e87a; }
+  .detail-badge { display:inline-block; background:var(--green-pale); color:var(--green-dark); padding:5px 18px; border-radius:50px; font-family:'Poppins',sans-serif; font-size:0.72rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; border:1px solid rgba(140,180,70,0.32); margin-bottom:14px; }
+  .spec-table th { background:var(--green-pale); color:var(--green-dark); font-family:'Poppins',sans-serif; font-size:0.82rem; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; }
+  .spec-table td { font-family:'Poppins',sans-serif; font-size:0.92rem; color:var(--text); }
+  .spec-table tr:hover td { background:var(--green-xpale); }
+  .use-case-card { background:#fff; border:1px solid var(--grey-light); border-radius:14px; padding:28px 22px; height:100%; transition:0.32s ease; }
+  .use-case-card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(57,114,11,0.22); border-color:rgba(140,180,70,0.35); }
+  .use-case-card .uc-icon { width:52px; height:52px; background:var(--green-pale); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:var(--green-dark); margin-bottom:16px; }
+  .use-case-card h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .use-case-card p { font-family:'Poppins',sans-serif; font-size:0.88rem; color:var(--text-muted); margin:0; line-height:1.65; }
+  .cta-strip { background:linear-gradient(135deg,#39720B 0%,#4e8f15 100%); border-radius:20px; }
+  .system-type-card { border-radius:18px; overflow:hidden; border:1px solid var(--grey-light); background:#fff; transition:0.3s; }
+  .system-type-card:hover { box-shadow:0 10px 35px rgba(57,114,11,0.16); transform:translateY(-4px); }
+  .system-type-card .st-img { height:200px; object-fit:cover; width:100%; }
+  .system-type-card .st-body { padding:24px; }
+  .system-type-card h5 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .system-type-card p { font-family:'Poppins',sans-serif; font-size:0.88rem; color:var(--text-muted); line-height:1.65; }
+  .process-step { text-align:center; padding:24px 16px; }
+  .process-num { width:64px; height:64px; background:var(--gradient); border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:800; margin:0 auto 16px; }
+  .process-step h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .process-step p { font-family:'Poppins',sans-serif; font-size:0.87rem; color:var(--text-muted); line-height:1.65; margin:0; }
+  .savings-card { background:var(--gradient); border-radius:16px; padding:32px 24px; color:#fff; text-align:center; }
+  .savings-card .s-num { font-family:'Outfit',sans-serif; font-size:3rem; font-weight:800; line-height:1; margin-bottom:8px; }
+  .savings-card .s-label { font-family:'Poppins',sans-serif; font-size:0.9rem; color:rgba(255,255,255,0.85); }
+  .faq-item { border:1px solid var(--grey-light); border-radius:12px; padding:20px 24px; margin-bottom:12px; background:#fff; }
+  .faq-item h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .faq-item p { font-family:'Poppins',sans-serif; font-size:0.9rem; color:var(--text-muted); margin:0; line-height:1.7; }
+  </style>
+</head>
+<body class="has-top-bar">
+
+<!-- ===== TOP INFO BAR (Option 1) ===== -->
+<div class="top-info-bar">
+  <a href="tel:+917229044369"><i class="bi bi-telephone-fill"></i> 72290 44369 / 9316731288</a>
+  <span class="tib-divider">|</span>
+  <a href="mailto:info@sunsightsenergy.com"><i class="bi bi-envelope-fill"></i> info@sunsightsenergy.com</a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<div class="nav-pill-wrapper" id="navPillWrapper">
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+    <div class="nav-inner">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/sunsights-logo-new.png" alt="SunSights" class="nav-logo"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="mobile-burger"><span></span><span></span><span></span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav nav-center align-items-lg-center">
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="product-inverter-stick-logger.html" data-mega="mega-tech"<>Products <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-digital">Cloud Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-green">Renewable Energy Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item d-lg-none mt-3 px-2">
+            <a href="contact.html" class="btn btn-primary-sun w-100 py-2">Get Brochures</a>
+          </li>
+        </ul>
+        <div class="nav-cta d-none d-lg-flex align-items-center">
+          <a href="contact.html" class="btn btn-primary-sun px-4 py-2" style="font-size:0.85rem;">Get Brochures</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- ========== MEGA OVERLAY ========== -->
+<div class="mega-overlay" id="megaOverlay"></div>
+
+<!-- MEGA MENUS (same as all pages) -->
+<div class="mega-menu" id="mega-tech">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Products</span>
+    <a href="product-data-logger.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-cpu"></i></span><span>Data Loggers</span></a>
+    <a href="product-rs485-ethernet.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ethernet"></i></span><span>RS-485 to Ethernet Converters</span></a>
+    <a href="product-rs485-4g.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-reception-4"></i></span><span>RS-485 to 4G Converters</span></a>
+    <a href="product-usb-converter.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-usb-symbol"></i></span><span>USB ↔ RS-232 / RS-485 Converters</span></a>
+    <a href="product-rs485-wifi.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-wifi"></i></span><span>RS-485 ↔ Wi-Fi Converters</span></a>
+  </div></div></div>
+</div>
+<div class="mega-menu" id="mega-digital">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Cloud Solutions</span>
+    <a href="digital-sunsights-live.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-sun-fill"></i></span><span>SunSights Live</span></a>
+    <a href="digital-sunconnect.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-diagram-3"></i></span><span>SunSights Connect</span></a>
+  </div></div></div>
+</div>
+<div class="mega-menu" id="mega-green">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Renewable Energy Solutions</span>
+    <a href="energy-rooftop-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-house-heart"></i></span><span>Rooftop Solar Solutions</span></a>
+    <a href="energy-hybrid-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-lightning-charge"></i></span><span>Hybrid Solar Systems</span></a>
+    <a href="energy-bess.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-battery-charging"></i></span><span>BESS</span></a>
+    <a href="energy-ev-parking.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ev-station-fill"></i></span><span>Solarize EV Solution</span></a>
+    <a href="energy-offgrid.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-globe"></i></span><span>Off-grid Energy Solutions</span></a>
+  </div></div></div>
+</div>
+
+<!-- ========== PAGE HERO ========== -->
+<section class="page-hero" style="background-image:url('images/residential-india-rooftop-aerial.jpg');">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content px-3">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="index.html#solutions">Solutions</a></li>
+        <li class="breadcrumb-item active">Residential</li>
+      </ol>
+    </nav>
+    <h1>Residential Solar Solutions</h1>
+    <p>Power your home with clean, affordable solar energy — customised to your rooftop, lifestyle, and budget.</p>
+    <div class="d-flex gap-3 justify-content-center mt-4 flex-wrap">
+      <a href="contact.html" class="btn btn-primary-sun btn-lg px-5">Get Free Survey</a>
+      <a href="#how-it-works" class="btn btn-outline-light btn-lg px-5">How It Works</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== OVERVIEW ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <span class="detail-badge">Residential Solutions</span>
+        <h2 class="section-title text-start">Solar Power, Made for Your Home</h2>
+        <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.8;">SunSights designs and installs residential solar systems tailored to your home's exact energy needs — whether you want to slash your electricity bill, go fully off-grid, or simply reduce your carbon footprint.</p>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;">We handle every step — from free site survey and custom system design to procurement, installation, government net metering, and ongoing monitoring through SunSights Live. Our certified engineers ensure your system is safe, efficient, and eligible for government subsidies under PM Surya Ghar and state solar schemes.</p>
+        <div class="row g-3 mt-3">
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Free Site Survey</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Subsidy Assistance</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Net Metering Support</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">25-Year Panel Warranty</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Live Monitoring App</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Same-Day Installation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="images/residential-house-solar-garden.jpg" alt="Residential Solar" class="img-fluid rounded-4 shadow" style="width:100%;max-height:440px;object-fit:cover;"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SAVINGS STATS ========== -->
+<section class="stats-section py-5">
+  <div class="container py-4">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="savings-card">
+          <div class="s-num">90%</div>
+          <div class="s-label">Reduction in Electricity Bills</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="savings-card">
+          <div class="s-num">3–5</div>
+          <div class="s-label">Year Payback Period</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="savings-card">
+          <div class="s-num">25+</div>
+          <div class="s-label">Years System Lifespan</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="savings-card">
+          <div class="s-num">1T+</div>
+          <div class="s-label">CO₂ Saved Per Home/Year</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SYSTEM TYPES ========== -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Choose What Fits You</p>
+      <h2 class="section-title">Residential System Types</h2>
+      <p class="section-sub">Every home is different. SunSights offers three types of residential solar systems — based on your power needs, budget, and backup requirements.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="system-type-card h-100">
+          <img src="images/residential-house-rooftop-panels.jpg" alt="Grid-Tied Solar" class="st-img"/>
+          <div class="st-body">
+            <span class="detail-badge" style="margin-bottom:10px;">Most Popular</span>
+            <h5>Grid-Tied (On-Grid) Solar</h5>
+            <p>Connected directly to the utility grid. Excess power is exported for credits through net metering. Ideal if your area has stable grid power and you want maximum savings.</p>
+            <ul style="font-family:'Poppins',sans-serif;font-size:0.88rem;color:var(--text-muted);padding-left:1.2rem;margin-top:12px;">
+              <li>Lowest cost & fastest ROI</li>
+              <li>Eligible for PM Surya Ghar subsidy (up to ₹78,000)</li>
+              <li>No battery required</li>
+              <li>Net metering for bill credits</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="system-type-card h-100">
+          <img src="images/residential-india-rooftop-aerial.jpg" alt="Hybrid Solar" class="st-img"/>
+          <div class="st-body">
+            <span class="detail-badge" style="margin-bottom:10px;">Best for Power Cuts</span>
+            <h5>Hybrid Solar System</h5>
+            <p>Grid-tied with battery backup. Powers your home from solar during the day, stores excess energy in batteries for night use or grid outages. Best of both worlds.</p>
+            <ul style="font-family:'Poppins',sans-serif;font-size:0.88rem;color:var(--text-muted);padding-left:1.2rem;margin-top:12px;">
+              <li>Uninterrupted power during outages</li>
+              <li>Battery backup for nights & load-shedding</li>
+              <li>Smart energy management</li>
+              <li>Compatible with BESS upgrade</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="system-type-card h-100">
+          <img src="images/residential-house-solar-garden.jpg" alt="Off-Grid Solar" class="st-img"/>
+          <div class="st-body">
+            <span class="detail-badge" style="margin-bottom:10px;">Full Independence</span>
+            <h5>Off-Grid Solar System</h5>
+            <p>Completely independent of the utility grid. Powered entirely by solar generation and battery storage. Ideal for rural areas or homes where grid connectivity is unreliable.</p>
+            <ul style="font-family:'Poppins',sans-serif;font-size:0.88rem;color:var(--text-muted);padding-left:1.2rem;margin-top:12px;">
+              <li>Zero reliance on grid electricity</li>
+              <li>Suitable for remote locations</li>
+              <li>Larger battery bank for 24/7 power</li>
+              <li>Generator backup option available</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== KEY BENEFITS ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Why Go Solar at Home</p>
+      <h2 class="section-title">Benefits for Homeowners</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-cash-coin"></i></div>
+          <h6>Slash Electricity Bills</h6>
+          <p>Most residential customers reduce their monthly electricity bill by 70–90% in the first year after going solar.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-currency-rupee"></i></div>
+          <h6>Government Subsidies</h6>
+          <p>Avail up to ₹78,000 in central government subsidy under PM Surya Ghar plus additional state-level incentives.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-house-check-fill"></i></div>
+          <h6>Increase Property Value</h6>
+          <p>Homes with rooftop solar command higher resale values — a solar system is a long-term asset, not just a utility.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-phone-fill"></i></div>
+          <h6>Monitor from Your Phone</h6>
+          <p>Track real-time generation, energy savings, and system health with the SunSights Live app on iOS or Android.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-tools"></i></div>
+          <h6>Hassle-Free Maintenance</h6>
+          <p>Solar panels have no moving parts and require minimal upkeep. SunSights provides AMC and annual cleaning services.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-leaf-fill"></i></div>
+          <h6>Reduce Carbon Footprint</h6>
+          <p>A typical 5kW residential system offsets over 1 tonne of CO₂ per year — equivalent to planting 50+ trees.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HOW IT WORKS ========== -->
+<section id="how-it-works" class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Simple Process</p>
+      <h2 class="section-title">Your Journey to Solar</h2>
+      <p class="section-sub">From your first inquiry to your first unit of solar power — we make going solar completely stress-free.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">1</div>
+          <h6>Free Site Survey</h6>
+          <p>Our certified engineer visits your home to assess rooftop area, shading, orientation, and your monthly electricity load pattern.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">2</div>
+          <h6>Custom System Design</h6>
+          <p>We design the optimal system size, layout, and component selection — and present you with a detailed proposal and ROI projection.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">3</div>
+          <h6>Installation in a Day</h6>
+          <p>Our certified installation team sets up your entire rooftop solar system — most residential systems go live in a single day.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">4</div>
+          <h6>Net Metering & Monitoring</h6>
+          <p>We handle DISCOM net metering paperwork and set up SunSights Live monitoring so you can track performance from day one.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Real Homes, Real Results</p>
+      <h2 class="section-title">Residential Projects</h2>
+      <p class="section-sub">Hundreds of homeowners across India trust SunSights for their rooftop solar needs.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/residential-house-rooftop-panels.jpg" alt="Gandhinagar Residential" class="img-fluid"/>
+            <div class="project-badge">19.24 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">19.24kW, Gandhinagar — Residential Rooftop</h6>
+            <p class="small text-muted mb-0">Grid-tied solar system delivering over 80% bill savings for a family home.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/residential-house-solar-garden.jpg" alt="Ahmedabad Residential" class="img-fluid"/>
+            <div class="project-badge">13.32 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">13.32kW, Ahmedabad — Residential Rooftop</h6>
+            <p class="small text-muted mb-0">On-grid rooftop solar with net metering for a suburban home.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/residential-india-rooftop-aerial.jpg" alt="Residential Solar" class="img-fluid" style="height:220px;object-fit:cover;width:100%;"/>
+            <div class="project-badge">5–10 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">Typical Home System, Gujarat — 5–10kW Range</h6>
+            <p class="small text-muted mb-0">Entry-level on-grid systems for urban apartments and independent homes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5">
+        <p class="section-label-text">Common Questions</p>
+        <h2 class="section-title text-start">Frequently Asked Questions</h2>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;">Have more questions? Our solar experts are happy to walk you through everything — from choosing the right system to understanding your subsidy eligibility.</p>
+        <a href="contact.html" class="btn btn-primary-sun mt-3">Talk to an Expert <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="col-lg-7">
+        <div class="faq-item">
+          <h6>How much does a residential solar system cost?</h6>
+          <p>A typical 3–5kW on-grid system costs between ₹1.5–2.5 lakh before subsidies. After the PM Surya Ghar subsidy (up to ₹78,000), the net cost is significantly lower. We provide detailed quotes after a free site survey.</p>
+        </div>
+        <div class="faq-item">
+          <h6>What subsidy am I eligible for as a homeowner?</h6>
+          <p>Under PM Surya Ghar Muft Bijli Yojana, homeowners can receive ₹30,000 for 1kW, ₹60,000 for 2kW, and ₹78,000 for 3kW and above systems. Many states offer additional subsidies on top of this.</p>
+        </div>
+        <div class="faq-item">
+          <h6>How long does installation take?</h6>
+          <p>Most residential systems (up to 10kW) are installed in a single day by our team. The entire process — from site survey to commissioning — typically takes 7–14 working days including DISCOM approvals.</p>
+        </div>
+        <div class="faq-item">
+          <h6>What happens on cloudy days or at night?</h6>
+          <p>On-grid systems continue to draw power from the grid when needed. Hybrid systems use stored battery power during nights and cloudy periods. Off-grid systems rely entirely on battery backup sized for your load.</p>
+        </div>
+        <div class="faq-item">
+          <h6>What maintenance does a solar system require?</h6>
+          <p>Very little — solar panels are designed to last 25+ years with minimal upkeep. We recommend an annual cleaning and system health check. Our AMC plans cover periodic inspections and priority support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="cta-strip p-5 text-center text-white">
+      <h3 class="mb-3" style="font-family:'Outfit',sans-serif;font-weight:800;color:#fff;">Start Saving with Solar Today</h3>
+      <p class="mb-4" style="color:rgba(255,255,255,0.80);font-family:'Poppins',sans-serif;">Book a free site survey and get a customised solar proposal for your home — no obligation, completely free.</p>
+      <a href="contact.html" class="btn btn-primary-sun btn-lg px-5 me-3">Get Free Survey</a>
+      <a href="solution-commercial.html" class="btn btn-outline-light btn-lg px-5">Commercial Solutions</a>
+    </div>
+  </div>
+</section>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-chevron-up"></i></button>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer pt-3 pb-2">
+  <div class="footer-inner">
+    <div class="row g-3 pb-2">
+      <div class="col-lg-3 col-md-6">
+        <div class="mb-2"><img src="images/sunsights-logo-new.png" alt="SunSights" class="footer-logo"/></div>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Solar and Wind Energy product manufacturer and solution provider committed to a sustainable tomorrow.</p>
+      </div>
+      <div class="col-lg-3 col-md-6" style="padding-left:2.5rem;">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Downloads</a></li>
+          <li><a href="contact.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Products</h6>
+        <ul class="footer-links">
+          <li><a href="product-inverter-stick-logger.html">Universal Inverter Stick Logger</a></li>
+          <li><a href="product-inverter-stick-logger-wifi.html">WiFi</a></li>
+          <li><a href="product-inverter-stick-logger-gsm.html">GSM</a></li>
+        </ul>
+        <h6 class="footer-heading mt-3">Solutions</h6>
+        <ul class="footer-links">
+          <li><a href="digital-sunsights-live.html">SunSights Live</a></li>
+          <li><a href="digital-sunconnect.html">SunSights Connect</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Stay updated with solar news and offers.</p>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control form-control-sun" placeholder="Your email"/>
+          <button class="btn btn-primary-sun px-3"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="d-flex gap-2 mt-2">
+          <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <div class="pt-2">
+      <p class="small mb-0" style="color:rgba(255,255,255,0.65);font-family:'Poppins',sans-serif;">© 2026 SunSights Energy Private Limited All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Commercial Solar Solutions – SunSights Energy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+  .page-hero {
+    position: relative; height: 480px;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 96px;
+    background-size: cover; background-position: center;
+  }
+  .page-hero-overlay { position:absolute; inset:0; background:linear-gradient(135deg,rgba(0,0,0,0.65) 0%,rgba(10,28,5,0.50) 100%); }
+  .page-hero-content { position:relative; z-index:2; color:#fff; text-align:center; }
+  .page-hero-content h1 { font-family:'Outfit',sans-serif; font-size:clamp(2.4rem,5vw,3.8rem); font-weight:800; letter-spacing:-0.03em; text-shadow:0 2px 10px rgba(0,0,0,0.30); color:#fff !important; margin-bottom:14px; }
+  .page-hero-content p { font-family:'Poppins',sans-serif; font-size:1.1rem; color:rgba(255,255,255,0.92); max-width:620px; margin:0 auto; line-height:1.7; }
+  .breadcrumb-item, .breadcrumb-item a { color:rgba(255,255,255,0.75); font-family:'Poppins',sans-serif; font-size:0.88rem; text-decoration:none; }
+  .breadcrumb-item.active { color:#c8e87a; }
+  .detail-badge { display:inline-block; background:var(--green-pale); color:var(--green-dark); padding:5px 18px; border-radius:50px; font-family:'Poppins',sans-serif; font-size:0.72rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; border:1px solid rgba(140,180,70,0.32); margin-bottom:14px; }
+  .spec-table th { background:var(--green-pale); color:var(--green-dark); font-family:'Poppins',sans-serif; font-size:0.82rem; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; }
+  .spec-table td { font-family:'Poppins',sans-serif; font-size:0.92rem; color:var(--text); }
+  .spec-table tr:hover td { background:var(--green-xpale); }
+  .use-case-card { background:#fff; border:1px solid var(--grey-light); border-radius:14px; padding:28px 22px; height:100%; transition:0.32s ease; }
+  .use-case-card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(57,114,11,0.22); border-color:rgba(140,180,70,0.35); }
+  .use-case-card .uc-icon { width:52px; height:52px; background:var(--green-pale); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:var(--green-dark); margin-bottom:16px; }
+  .use-case-card h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .use-case-card p { font-family:'Poppins',sans-serif; font-size:0.88rem; color:var(--text-muted); margin:0; line-height:1.65; }
+  .cta-strip { background:linear-gradient(135deg,#39720B 0%,#4e8f15 100%); border-radius:20px; }
+  .sector-card { border-radius:16px; overflow:hidden; background:#fff; border:1px solid var(--grey-light); transition:0.3s; }
+  .sector-card:hover { box-shadow:0 10px 35px rgba(57,114,11,0.16); transform:translateY(-4px); }
+  .sector-card .sc-img { height:180px; object-fit:cover; width:100%; }
+  .sector-card .sc-body { padding:20px; }
+  .sector-card h5 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:6px; font-size:1.05rem; }
+  .sector-card p { font-family:'Poppins',sans-serif; font-size:0.87rem; color:var(--text-muted); margin:0; line-height:1.6; }
+  /* ── Commercial Process ── */
+  .process-step { text-align:center; padding:24px 16px; }
+  .process-num { width:64px; height:64px; background:var(--gradient); border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:800; margin:0 auto 16px; }
+  .process-step h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .process-step p { font-family:'Poppins',sans-serif; font-size:0.87rem; color:var(--text-muted); line-height:1.65; margin:0; }
+  .roi-card { background:var(--gradient); border-radius:16px; padding:28px 22px; color:#fff; text-align:center; }
+  .roi-card .r-num { font-family:'Outfit',sans-serif; font-size:2.8rem; font-weight:800; line-height:1; margin-bottom:8px; }
+  .roi-card .r-label { font-family:'Poppins',sans-serif; font-size:0.88rem; color:rgba(255,255,255,0.85); }
+  .industry-tag { display:inline-block; background:var(--green-pale); color:var(--green-dark); padding:6px 16px; border-radius:50px; font-family:'Poppins',sans-serif; font-size:0.82rem; font-weight:600; margin:4px; border:1px solid rgba(140,180,70,0.30); }
+  </style>
+</head>
+<body class="has-top-bar">
+
+<!-- ===== TOP INFO BAR (Option 1) ===== -->
+<div class="top-info-bar">
+  <a href="tel:+917229044369"><i class="bi bi-telephone-fill"></i> 72290 44369 / 9316731288</a>
+  <span class="tib-divider">|</span>
+  <a href="mailto:info@sunsightsenergy.com"><i class="bi bi-envelope-fill"></i> info@sunsightsenergy.com</a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<div class="nav-pill-wrapper" id="navPillWrapper">
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+    <div class="nav-inner">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/sunsights-logo-new.png" alt="SunSights" class="nav-logo"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="mobile-burger"><span></span><span></span><span></span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav nav-center align-items-lg-center">
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="product-inverter-stick-logger.html" data-mega="mega-tech"<>Products <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-digital">Cloud Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-green">Renewable Energy Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item d-lg-none mt-3 px-2">
+            <a href="contact.html" class="btn btn-primary-sun w-100 py-2">Get Brochures</a>
+          </li>
+        </ul>
+        <div class="nav-cta d-none d-lg-flex align-items-center">
+          <a href="contact.html" class="btn btn-primary-sun px-4 py-2" style="font-size:0.85rem;">Get Brochures</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<div class="mega-overlay" id="megaOverlay"></div>
+
+<div class="mega-menu" id="mega-tech">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Products</span>
+    <a href="product-data-logger.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-cpu"></i></span><span>Data Loggers</span></a>
+    <a href="product-rs485-ethernet.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ethernet"></i></span><span>RS-485 to Ethernet Converters</span></a>
+    <a href="product-rs485-4g.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-reception-4"></i></span><span>RS-485 to 4G Converters</span></a>
+    <a href="product-usb-converter.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-usb-symbol"></i></span><span>USB ↔ RS-232 / RS-485 Converters</span></a>
+    <a href="product-rs485-wifi.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-wifi"></i></span><span>RS-485 ↔ Wi-Fi Converters</span></a>
+  </div></div></div>
+</div>
+<div class="mega-menu" id="mega-digital">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Cloud Solutions</span>
+    <a href="digital-sunsights-live.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-sun-fill"></i></span><span>SunSights Live</span></a>
+    <a href="digital-sunconnect.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-diagram-3"></i></span><span>SunSights Connect</span></a>
+  </div></div></div>
+</div>
+<div class="mega-menu" id="mega-green">
+  <div class="mega-menu-inner"><div class="mega-columns mega-one-col"><div class="mega-col mega-col-main mega-col-full">
+    <span class="mega-col-label">Renewable Energy Solutions</span>
+    <a href="energy-rooftop-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-house-heart"></i></span><span>Rooftop Solar Solutions</span></a>
+    <a href="energy-hybrid-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-lightning-charge"></i></span><span>Hybrid Solar Systems</span></a>
+    <a href="energy-bess.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-battery-charging"></i></span><span>BESS</span></a>
+    <a href="energy-ev-parking.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ev-station-fill"></i></span><span>Solarize EV Solution</span></a>
+    <a href="energy-offgrid.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-globe"></i></span><span>Off-grid Energy Solutions</span></a>
+  </div></div></div>
+</div>
+
+<!-- ========== PAGE HERO ========== -->
+<section class="page-hero" style="background-image:url('images/commercial-solar-farm-aerial.jpg');">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content px-3">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="index.html#solutions">Solutions</a></li>
+        <li class="breadcrumb-item active">Commercial</li>
+      </ol>
+    </nav>
+    <h1>Commercial Solar Solutions</h1>
+    <p>Scalable, high-performance solar systems engineered to cut your business's energy costs and maximise long-term ROI.</p>
+    <div class="d-flex gap-3 justify-content-center mt-4 flex-wrap">
+      <a href="contact.html" class="btn btn-primary-sun btn-lg px-5">Get a Commercial Quote</a>
+      <a href="#sectors" class="btn btn-outline-light btn-lg px-5">Industries We Serve</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== OVERVIEW ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <span class="detail-badge">Commercial Solutions</span>
+        <h2 class="section-title text-start">Powering Businesses with Solar</h2>
+        <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.8;">SunSights delivers end-to-end commercial solar solutions for factories, offices, warehouses, educational institutions, hospitals, and industrial plants — at any scale, from 10kW to multiple MWs.</p>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;">We understand that for businesses, solar is a financial decision as much as an environmental one. Our engineering-first approach ensures every commercial system is optimised for maximum generation, fast ROI, and minimal disruption to your operations. From EPC turnkey delivery to O&M contracts, we're your long-term solar partner.</p>
+        <div class="row g-3 mt-3">
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">10kW to Multi-MW</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">EPC Turnkey Delivery</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">DISCOM-Compliant</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">O&M Support</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Remote Monitoring</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <i class="bi bi-check-circle-fill" style="color:var(--green-mid);font-size:1.2rem;"></i>
+              <span style="font-family:'Poppins',sans-serif;font-size:0.9rem;color:var(--dark);font-weight:500;">Government Tender Expertise</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="images/commercial-rooftop-city.jpg" alt="Commercial Solar" class="img-fluid rounded-4 shadow" style="width:100%;max-height:440px;object-fit:cover;"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ROI STATS ========== -->
+<section class="stats-section py-5">
+  <div class="container py-4">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="roi-card">
+          <div class="r-num">60%</div>
+          <div class="r-label">Average Energy Cost Reduction</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="roi-card">
+          <div class="r-num">3–6</div>
+          <div class="r-label">Year Payback Period</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="roi-card">
+          <div class="r-num">800+</div>
+          <div class="r-label">kW Deployed in Government Tenders</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="roi-card">
+          <div class="r-num">25yr</div>
+          <div class="r-label">Performance Warranty on Panels</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHAT WE OFFER ========== -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Our Capabilities</p>
+      <h2 class="section-title">What We Deliver</h2>
+      <p class="section-sub">From rooftop to ground-mount, grid-tied to hybrid — SunSights covers every commercial solar use case.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-building-fill-gear"></i></div>
+          <h6>Industrial Rooftop Solar</h6>
+          <p>Large-scale rooftop systems for factories, warehouses, and industrial complexes — from 50kW to several MW on existing rooftop space.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-diagram-3-fill"></i></div>
+          <h6>Ground-Mount Solar</h6>
+          <p>Utility-scale and commercial ground-mount installations on open land, optimised with single-axis trackers or fixed-tilt structures.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-battery-charging"></i></div>
+          <h6>Solar + BESS Integration</h6>
+          <p>Battery Energy Storage Systems paired with solar for peak-shaving, demand management, and critical load backup for commercial facilities.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-ev-station-fill"></i></div>
+          <h6>Solar EV Charging Canopy</h6>
+          <p>Solar carport and EV charging infrastructure for commercial parking lots, office campuses, and corporate facilities.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
+          <h6>IoT Monitoring & O&M</h6>
+          <p>Enterprise-grade remote monitoring via SunSights Live, with AMC packages ensuring optimal performance and minimal downtime.</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="use-case-card">
+          <div class="uc-icon"><i class="bi bi-award-fill"></i></div>
+          <h6>Government Tender Projects</h6>
+          <p>Proven track record in government solar tenders — including 800kW+ in Gujarat — with full compliance and documentation support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SECTORS ========== -->
+<section id="sectors" class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Industries We Serve</p>
+      <h2 class="section-title">Sectors We Power</h2>
+      <p class="section-sub">SunSights commercial solar solutions are trusted across diverse industries — wherever large energy consumption meets the need for sustainability.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-rooftop-city.jpg" alt="Industrial / Manufacturing" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-gear-fill me-2" style="color:var(--green-mid);"></i>Industrial / Manufacturing</h5>
+            <p>Reduce high-tariff C&I electricity bills with large-scale rooftop or ground-mount systems. Ideal for factories, processing units, and production facilities.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-solar-farm-ground.jpg" alt="Corporate Offices" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-buildings-fill me-2" style="color:var(--green-mid);"></i>Corporate Offices & IT Parks</h5>
+            <p>Green energy for corporate campuses with rooftop solar, EV charging, and live monitoring dashboards for sustainability reporting.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-solar-panels-closeup.jpg" alt="Educational Institutions" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-mortarboard-fill me-2" style="color:var(--green-mid);"></i>Educational Institutions</h5>
+            <p>Schools, colleges, and universities benefit from reduced operational costs and become green campuses with rooftop solar.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-solar-farm-mountain.jpg" alt="Hospitals" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-hospital-fill me-2" style="color:var(--green-mid);"></i>Hospitals & Healthcare</h5>
+            <p>Critical load backup and uninterrupted power with hybrid solar + BESS — ensuring 24/7 uptime for healthcare facilities.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-solar-farm-aerial.jpg" alt="Government" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-bank2 me-2" style="color:var(--green-mid);"></i>Government & Public Sector</h5>
+            <p>Turnkey EPC delivery for government solar tenders with full MNRE and state-level compliance. Proven experience with 800kW+ projects in Gujarat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="sector-card h-100">
+          <img src="images/commercial-solar-farm-mountain.jpg" alt="Commercial Real Estate" class="sc-img"/>
+          <div class="sc-body">
+            <h5><i class="bi bi-building-check-fill me-2" style="color:var(--green-mid);"></i>Commercial Real Estate</h5>
+            <p>Add green credentials and reduce common-area electricity costs for malls, hotels, and commercial complexes with rooftop solar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5 text-center">
+      <p style="font-family:'Poppins',sans-serif;font-size:0.95rem;color:var(--text-muted);margin-bottom:16px;">We also serve:</p>
+      <div>
+        <span class="industry-tag">Cold Storage</span>
+        <span class="industry-tag">Textile Mills</span>
+        <span class="industry-tag">Food Processing</span>
+        <span class="industry-tag">Logistics & Warehousing</span>
+        <span class="industry-tag">Petrol Pumps</span>
+        <span class="industry-tag">Hotels & Resorts</span>
+        <span class="industry-tag">Retail Chains</span>
+        <span class="industry-tag">Data Centres</span>
+        <span class="industry-tag">Municipal Bodies</span>
+        <span class="industry-tag">NGOs & Trusts</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== OUR PROCESS ========== -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">How We Work</p>
+      <h2 class="section-title">Our Commercial Process</h2>
+      <p class="section-sub">A structured, transparent process — from initial assessment to commissioning and beyond.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-2">
+        <div class="process-step">
+          <div class="process-num">1</div>
+          <h6>Site Assessment</h6>
+          <p>Our engineers survey your rooftop, audit your load, and analyse shading and grid connection.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <div class="process-step">
+          <div class="process-num">2</div>
+          <h6>Detailed Engineering</h6>
+          <p>We prepare a full DPR with layout drawings, yield simulations, and ROI projections.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <div class="process-step">
+          <div class="process-num">3</div>
+          <h6>Approvals & Procurement</h6>
+          <p>We handle DISCOM approvals and procure certified, premium-grade components.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <div class="process-step">
+          <div class="process-num">4</div>
+          <h6>Installation & Testing</h6>
+          <p>Our EPC team installs, commissions, and delivers full handover documentation.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <div class="process-step">
+          <div class="process-num">5</div>
+          <h6>O&M & Monitoring</h6>
+          <p>We set up SunSights Live monitoring and offer AMC contracts for ongoing maintenance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Proven Track Record</p>
+      <h2 class="section-title">Commercial Projects</h2>
+      <p class="section-sub">From SMEs to government tenders — SunSights has a proven record of delivering commercial solar projects across India.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-rooftop-city.jpg" alt="B.D Enterprises" class="img-fluid"/>
+            <div class="project-badge">100 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">100kW, Silvasa — B.D Enterprises</h6>
+            <p class="small text-muted mb-0">Grid-tied rooftop solar at industrial building. Reduces energy costs by 65%.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-solar-panels-closeup.jpg" alt="BST Eltromat" class="img-fluid"/>
+            <div class="project-badge">50 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">50kW, Anand — BST Eltromat India Pvt. Ltd.</h6>
+            <p class="small text-muted mb-0">Industrial rooftop solar system at manufacturing facility.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-solar-farm-ground.jpg" alt="Advanced Microdevices" class="img-fluid"/>
+            <div class="project-badge">100 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">100kW, Ambala — Advanced Microdevices</h6>
+            <p class="small text-muted mb-0">Hybrid solar solution for uninterrupted industrial power supply.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-solar-farm-aerial.jpg" alt="SLS HQ" class="img-fluid"/>
+            <div class="project-badge">60 kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">60kW, Anand — System Level Solutions (HQ)</h6>
+            <p class="small text-muted mb-0">Grid-tied rooftop solar at company headquarters.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-solar-farm-ground.jpg" alt="Government Tender Gujarat" class="img-fluid" style="height:220px;object-fit:cover;width:100%;"/>
+            <div class="project-badge">800+ kW</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">800kW+, Gujarat — Government Solar Tender</h6>
+            <p class="small text-muted mb-0">Major government EPC project in Gujarat — end-to-end turnkey delivery.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/commercial-solar-panels-closeup.jpg" alt="Multi-Site Monitoring" class="img-fluid" style="height:220px;object-fit:cover;width:100%;"/>
+            <div class="project-badge">Multi-Site</div>
+          </div>
+          <div class="project-body p-3">
+            <h6 class="mb-1">Multi-Site Portfolio — Pan-India O&M</h6>
+            <p class="small text-muted mb-0">Remote monitoring and maintenance across 300+ active commercial sites through SunSights Live.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SPEC TABLE ========== -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">What's Included</p>
+      <h2 class="section-title">Commercial Package Overview</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <table class="table spec-table table-bordered table-hover rounded-3 overflow-hidden">
+          <thead><tr><th style="width:35%">Service / Feature</th><th>Details</th></tr></thead>
+          <tbody>
+            <tr><td class="fw-600">Site Assessment</td><td>Free detailed site survey including structural, electrical, and shading analysis</td></tr>
+            <tr><td class="fw-600">System Sizing</td><td>10kW to multi-MW — customised to your actual load profile and available space</td></tr>
+            <tr><td class="fw-600">Engineering Documents</td><td>Detailed Project Report (DPR), SLD, layout drawings, and yield simulations</td></tr>
+            <tr><td class="fw-600">Government Approvals</td><td>DISCOM net metering, MNRE registration, structural certificates, and fire NOC support</td></tr>
+            <tr><td class="fw-600">Installation</td><td>Certified EPC team — turnkey installation including civil, electrical, and commissioning</td></tr>
+            <tr><td class="fw-600">Monitoring</td><td>SunSights Live platform — real-time generation data, alerts, and performance reports</td></tr>
+            <tr><td class="fw-600">Warranty</td><td>25-year panel performance warranty; 5-year inverter warranty; 10-year workmanship warranty</td></tr>
+            <tr><td class="fw-600">O&M Contracts</td><td>Annual Maintenance Contracts with periodic cleaning, health checks, and priority support</td></tr>
+            <tr><td class="fw-600">Financing Options</td><td>Capex, Opex (RESCO model), and loan facilitation available</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="cta-strip p-5 text-center text-white">
+      <h3 class="mb-3" style="font-family:'Outfit',sans-serif;font-weight:800;color:#fff;">Let's Talk Business-Grade Solar</h3>
+      <p class="mb-4" style="color:rgba(255,255,255,0.80);font-family:'Poppins',sans-serif;">Share your site details and monthly electricity bill — our commercial solar experts will get back to you with a detailed savings analysis within 24 hours.</p>
+      <a href="contact.html" class="btn btn-primary-sun btn-lg px-5 me-3">Get a Free Quote</a>
+      <a href="solution-residential.html" class="btn btn-outline-light btn-lg px-5">Residential Solutions</a>
+    </div>
+  </div>
+</section>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-chevron-up"></i></button>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer pt-3 pb-2">
+  <div class="footer-inner">
+    <div class="row g-3 pb-2">
+      <div class="col-lg-3 col-md-6">
+        <div class="mb-2"><img src="images/sunsights-logo-new.png" alt="SunSights" class="footer-logo"/></div>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Solar and Wind Energy product manufacturer and solution provider committed to a sustainable tomorrow.</p>
+      </div>
+      <div class="col-lg-3 col-md-6" style="padding-left:2.5rem;">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Downloads</a></li>
+          <li><a href="contact.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Products</h6>
+        <ul class="footer-links">
+          <li><a href="product-inverter-stick-logger.html">Universal Inverter Stick Logger</a></li>
+          <li><a href="product-inverter-stick-logger-wifi.html">WiFi</a></li>
+          <li><a href="product-inverter-stick-logger-gsm.html">GSM</a></li>
+        </ul>
+        <h6 class="footer-heading mt-3">Solutions</h6>
+        <ul class="footer-links">
+          <li><a href="digital-sunsights-live.html">SunSights Live</a></li>
+          <li><a href="digital-sunconnect.html">SunSights Connect</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Stay updated with solar news and offers.</p>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control form-control-sun" placeholder="Your email"/>
+          <button class="btn btn-primary-sun px-3"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="d-flex gap-2 mt-2">
+          <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <div class="pt-2">
+      <p class="small mb-0" style="color:rgba(255,255,255,0.65);font-family:'Poppins',sans-serif;">© 2026 SunSights Energy Private Limited All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

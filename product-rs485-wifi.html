@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RS-485 ↔ Wi-Fi Converters – SunSights Energy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+  .page-hero {
+    position: relative; height: 420px;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 96px;
+    background-size: cover; background-position: center;
+  }
+  .page-hero-overlay { position:absolute; inset:0; background:linear-gradient(135deg,rgba(0,0,0,0.60) 0%,rgba(26,36,9,0.40) 100%); }
+  .page-hero-content { position:relative; z-index:2; color:#fff; text-align:center; }
+  .page-hero-content h1 { font-family:'Outfit',sans-serif; font-size:clamp(2.4rem,5vw,3.8rem); font-weight:800; letter-spacing:-0.03em; text-shadow:0 2px 10px rgba(0,0,0,0.30); color:#fff !important; margin-bottom:14px; }
+  .page-hero-content p { font-family:'Poppins',sans-serif; font-size:1.1rem; color:rgba(255,255,255,0.92); max-width:580px; margin:0 auto; line-height:1.7; }
+  .breadcrumb-item, .breadcrumb-item a { color:rgba(255,255,255,0.75); font-family:'Poppins',sans-serif; font-size:0.88rem; text-decoration:none; }
+  .breadcrumb-item.active { color:#c8e87a; }
+  /* Product-detail layout */
+  .detail-badge { display:inline-block; background:var(--green-pale); color:var(--green-dark); padding:5px 18px; border-radius:50px; font-family:'Poppins',sans-serif; font-size:0.72rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; border:1px solid rgba(140,180,70,0.32); margin-bottom:14px; }
+  .spec-table th { background:var(--green-pale); color:var(--green-dark); font-family:'Poppins',sans-serif; font-size:0.82rem; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; }
+  .spec-table td { font-family:'Poppins',sans-serif; font-size:0.92rem; color:var(--text); }
+  .spec-table tr:hover td { background:var(--green-xpale); }
+  .use-case-card { background:#fff; border:1px solid var(--grey-light); border-radius:14px; padding:28px 22px; height:100%; transition:0.32s ease; }
+  .use-case-card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(57,114,11,0.22); border-color:rgba(140,180,70,0.35); }
+  .use-case-card .uc-icon { width:52px; height:52px; background:var(--green-pale); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:var(--green-dark); margin-bottom:16px; }
+  .use-case-card h6 { font-family:'Outfit',sans-serif; font-weight:700; color:var(--dark); margin-bottom:8px; }
+  .use-case-card p { font-family:'Poppins',sans-serif; font-size:0.88rem; color:var(--text-muted); margin:0; line-height:1.65; }
+  .cta-strip { background:linear-gradient(135deg,#39720B 0%,#4e8f15 100%); border-radius:20px; }
+</style>
+</head>
+<body class="has-top-bar">
+
+<!-- ===== TOP INFO BAR (Option 1) ===== -->
+<div class="top-info-bar">
+  <a href="tel:+917229044369"><i class="bi bi-telephone-fill"></i> 72290 44369 / 9316731288</a>
+  <span class="tib-divider">|</span>
+  <a href="mailto:info@sunsightsenergy.com"><i class="bi bi-envelope-fill"></i> info@sunsightsenergy.com</a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<div class="nav-pill-wrapper" id="navPillWrapper">
+  <nav class="navbar navbar-expand-lg" id="mainNav">
+    <div class="nav-inner">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/sunsights-logo-new.png" alt="SunSights" class="nav-logo"/>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="mobile-burger"><span></span><span></span><span></span></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav nav-center align-items-lg-center">
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="product-inverter-stick-logger.html" data-mega="mega-tech"<>Products <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-digital">Cloud Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item mega-nav-item">
+            <a class="nav-link" href="#" data-mega="mega-green">Renewable Energy Solutions <i class="bi bi-chevron-down nav-chevron"></i></a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item d-lg-none mt-3 px-2">
+            <a href="contact.html" class="btn btn-primary-sun w-100 py-2">Get Brochures</a>
+          </li>
+        </ul>
+        <div class="nav-cta d-none d-lg-flex align-items-center">
+          <a href="contact.html" class="btn btn-primary-sun px-4 py-2" style="font-size:0.85rem;">Get Brochures</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<!-- ========== MEGA OVERLAY ========== -->
+<div class="mega-overlay" id="megaOverlay"></div>
+
+<!-- ========== MEGA MENU: STICK LOGGER ========== -->
+<div class="mega-menu" id="mega-tech">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Products</span>
+        <a href="product-inverter-stick-logger.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-hdd-network-fill"></i></span><span>Universal Inverter Stick Logger</span></a>
+        <div class="mega-sub-group">
+          <a href="product-inverter-stick-logger-gsm.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-reception-4"></i></span><span>GSM</span></a>
+          <a href="product-inverter-stick-logger-wifi.html" class="mega-link-sub"><span class="mega-link-sub-icon"><i class="bi bi-wifi"></i></span><span>WiFi</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: DIGITAL SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-digital">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Cloud Solutions</span>
+        <a href="digital-sunsights-live.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-sun-fill"></i></span><span>SunSights Live</span></a>
+        <a href="digital-sunconnect.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-diagram-3"></i></span><span>SunSights Connect</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MEGA MENU: CLEAN ENERGY SOLUTIONS ========== -->
+<div class="mega-menu" id="mega-green">
+  <div class="mega-menu-inner">
+    <div class="mega-columns mega-one-col">
+      <div class="mega-col mega-col-main mega-col-full">
+        <span class="mega-col-label">Renewable Energy Solutions</span>
+        <a href="energy-rooftop-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-house-heart"></i></span><span>Rooftop Solar Solutions</span></a>
+        <a href="energy-hybrid-solar.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-lightning-charge"></i></span><span>Hybrid Solar Systems</span></a>
+        <a href="energy-bess.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-battery-charging"></i></span><span>BESS</span></a>
+        <a href="energy-ev-parking.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-ev-station-fill"></i></span><span>Solarize EV Solution</span></a>
+        <a href="energy-offgrid.html" class="mega-link-primary"><span class="mega-link-icon"><i class="bi bi-globe"></i></span><span>Off-grid Energy Solutions</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== PAGE HERO ========== -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1551703599-6b3e8379aa8c?w=1400&q=80');">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content px-3">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="#">Tech Products</a></li>
+        <li class="breadcrumb-item active">RS-485 ↔ Wi-Fi Converters</li>
+      </ol>
+    </nav>
+    <h1>RS-485 ↔ Wi-Fi Converters</h1>
+    <p>Wirelessly extend RS-485 serial networks over Wi-Fi — eliminating long cable runs inside buildings and enabling cost-eff...</p>
+  </div>
+</section>
+
+
+<!-- PRODUCT DETAIL -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <span class="detail-badge">Wireless Gateway</span>
+        <h2 class="section-title text-start">RS-485 ↔ Wi-Fi Converters</h2>
+        <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.8;">Wirelessly extend RS-485 serial networks over Wi-Fi — eliminating long cable runs inside buildings and enabling cost-effective upgrades of existing wired installations.</p>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;">The SunSights RS-485 to Wi-Fi converter bridges serial RS-485 devices to your 2.4 GHz Wi-Fi network, making them accessible to any device on the same LAN — or via the internet through port forwarding. With support for Modbus RTU-to-TCP translation, it integrates seamlessly with SCADA, cloud monitoring dashboards, and custom IoT applications. A built-in web UI simplifies configuration without any special tools.</p>
+        <a href="contact.html" class="btn btn-primary-sun mt-3 me-3">Get a Quote <i class="bi bi-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn-outline-sun mt-3">Request Demo</a>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8c?w=800&q=80" alt="RS-485 ↔ Wi-Fi Converters" class="img-fluid rounded-4 shadow" style="width:100%;max-height:420px;object-fit:contain;background:#f7fbee;padding:24px;"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS TABLE -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Technical Specifications</p>
+      <h2 class="section-title">Product Specifications</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <table class="table spec-table table-bordered table-hover rounded-3 overflow-hidden">
+          <thead><tr><th style="width:38%">Parameter</th><th>Value</th></tr></thead>
+          <tbody><tr><td class="fw-600">Wi-Fi Standard</td><td>IEEE 802.11 b/g/n (2.4 GHz)</td></tr><tr><td class="fw-600">Security</td><td>WPA/WPA2/WPA3 PSK</td></tr><tr><td class="fw-600">Serial Interface</td><td>RS-485 (2-wire)</td></tr><tr><td class="fw-600">Baud Rate</td><td>1200 – 115200 bps</td></tr><tr><td class="fw-600">Network Modes</td><td>Station (STA) / Access Point (AP) / AP+STA</td></tr><tr><td class="fw-600">Protocols</td><td>TCP Server, TCP Client, UDP, Modbus TCP</td></tr><tr><td class="fw-600">Configuration</td><td>Web-based UI (192.168.4.1 in AP mode)</td></tr><tr><td class="fw-600">Power Supply</td><td>5 V DC via micro-USB</td></tr><tr><td class="fw-600">Certifications</td><td>CE, FCC, RoHS</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <p class="section-label-text">Applications</p>
+      <h2 class="section-title">Use Cases</h2>
+    </div>
+    <div class="row g-4 justify-content-center"><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-wifi"></i></div>
+            <h6>Cable-Free Monitoring</h6>
+            <p>Eliminate RS-485 cabling between floors or buildings by going wireless.</p>
+          </div>
+        </div><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-house"></i></div>
+            <h6>Residential Solar</h6>
+            <p>Connect rooftop inverters to home Wi-Fi for real-time mobile monitoring.</p>
+          </div>
+        </div><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-building"></i></div>
+            <h6>Office Buildings</h6>
+            <p>Monitor energy meters on each floor wirelessly via the building LAN.</p>
+          </div>
+        </div><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-sun"></i></div>
+            <h6>Solar Carports</h6>
+            <p>Link inverters in outdoor solar carport structures without trenching new cables.</p>
+          </div>
+        </div><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-broadcast"></i></div>
+            <h6>Retrofit Installations</h6>
+            <p>Add wireless connectivity to legacy RS-485 installations with zero wiring changes.</p>
+          </div>
+        </div><div class="col-md-4 col-sm-6">
+          <div class="use-case-card">
+            <div class="uc-icon"><i class="bi bi-diagram-3"></i></div>
+            <h6>IoT Prototyping</h6>
+            <p>Rapidly prototype Modbus-based IoT solutions without hardware changes.</p>
+          </div>
+        </div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-5 bg-light-warm">
+  <div class="container py-4">
+    <div class="cta-strip p-5 text-center text-white">
+      <h3 class="mb-3" style="font-family:'Outfit',sans-serif;font-weight:800;color:#fff;">Ready to Get Started?</h3>
+      <p class="mb-4" style="color:rgba(255,255,255,0.80);font-family:'Poppins',sans-serif;">Contact our team for pricing, datasheets, and technical support.</p>
+      <a href="contact.html" class="btn btn-primary-sun btn-lg px-5 me-3">Contact Sales</a>
+      <a href="index.html#products" class="btn btn-outline-light btn-lg px-5">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-chevron-up"></i></button>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer pt-3 pb-2">
+  <div class="footer-inner">
+    <div class="row g-3 pb-2">
+      <div class="col-lg-3 col-md-6">
+        <div class="mb-2"><img src="images/sunsights-logo-new.png" alt="SunSights" class="footer-logo"/></div>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Solar and Wind Energy product manufacturer and solution provider committed to a sustainable tomorrow.</p>
+      </div>
+      <div class="col-lg-3 col-md-6" style="padding-left:2.5rem;">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">FAQs</a></li>
+          <li><a href="contact.html">Downloads</a></li>
+          <li><a href="contact.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Stick Logger</h6>
+        <ul class="footer-links">
+          <li><a href="product-inverter-stick-logger.html">Stick Logger</a></li>
+          <li><a href="product-inverter-stick-logger-gsm.html">GSM Variant</a></li>
+          <li><a href="product-inverter-stick-logger-wifi.html">WiFi Variant</a></li>
+          <li><a href="digital-sunsights-live.html">SunSights Live</a></li>
+          <li><a href="digital-sunconnect.html">SunSights Connect</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="small" style="color:rgba(255,255,255,0.75);font-family:'Poppins',sans-serif;">Stay updated with solar news and offers.</p>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control form-control-sun" placeholder="Your email"/>
+          <button class="btn btn-primary-sun px-3"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="d-flex gap-2 mt-2">
+          <a href="https://www.facebook.com/SunSightsSolar/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="https://twitter.com/SunsightsSolar" target="_blank" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.linkedin.com/company/sunsights-solar/" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/channel/UCo-2FdOuInTTU-dLHvJ5G5g" target="_blank" class="social-btn"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.instagram.com/sunsightssolar/" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <div class="pt-2">
+      <p class="small mb-0" style="color:rgba(255,255,255,0.65);font-family:'Poppins',sans-serif;">© 2026 SunSights Energy Private Limited All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
